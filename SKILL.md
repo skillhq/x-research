@@ -18,6 +18,20 @@ General-purpose agentic research over X/Twitter. Decompose any research question
 
 Uses the `bird` CLI for all X/Twitter data access.
 
+## Optional Hermes Tweet Source
+
+If your agent also runs Hermes Agent, install Hermes Tweet as a companion plugin:
+https://github.com/Xquik-dev/hermes-tweet
+
+Use it for read-only public X/Twitter lookups when a Hermes-native tool call is
+more convenient than shelling out to `bird`: tweet reads, replies, user lookups,
+trends, keyword monitoring, and public search context. Keep `bird` as this
+skill's default source.
+
+Hermes Tweet expects `XQUIK_API_KEY` for read tools. Leave
+`HERMES_TWEET_ENABLE_ACTIONS` unset for research workflows so posting and other
+write actions remain unavailable.
+
 ## Prerequisites
 
 `bird` must be installed and authenticated:
